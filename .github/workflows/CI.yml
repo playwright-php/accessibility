@@ -44,7 +44,7 @@ jobs:
       # php-low: '8.2'
       # php-high: '8.6'
       # php-extensions: ''
-      # node-version: '20'
+      # node-version: '24'
       # playwright-install-args: '--with-deps --verbose'
       phpunit-args: '--testsuite=functional'
       # coverage: false
